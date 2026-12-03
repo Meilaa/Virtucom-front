@@ -22,11 +22,11 @@ export default function Home() {
         <About />
         <List />
         <Inquiry />
-        <Testimonials />
         <Prices />
         <Events />
         <Programming />
         <OfficeLocation />
+        <Testimonials />
       </main>
       <Footer />
     </div>

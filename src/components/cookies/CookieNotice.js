@@ -34,7 +34,10 @@ export default function CookieNotice() {
       <p>
         Šioje svetainėje naudojame būtinus slapukus veikimui ir, jei sutiksite,
         galime naudoti analitiką svetainei tobulinti. Daugiau:{" "}
-        <a href="/privatumas">privatumo politika</a>.
+        <a href="/privatumas" target="_blank" rel="noopener noreferrer">
+          privatumo politika
+        </a>
+        .
       </p>
       <button type="button" className={styles.button} onClick={accept}>
         Sutinku

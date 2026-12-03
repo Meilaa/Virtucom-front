@@ -70,7 +70,12 @@ function Footer() {
         </div>
         <div className={styles.footerInfoBottom}>
           <span>Įm. kodas 185285648 / PVM kodas LT852856412</span>
-          <a className={styles.privacyLink} href="/privatumas">
+          <a
+            className={styles.privacyLink}
+            href="/privatumas"
+            target="_blank"
+            rel="noopener noreferrer"
+          >
             Privatumo politika
           </a>
         </div>

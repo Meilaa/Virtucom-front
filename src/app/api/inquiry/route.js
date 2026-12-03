@@ -27,7 +27,10 @@ export async function POST(request) {
     );
   }
   if (!device) {
-    return NextResponse.json({ error: "Pasirinkite įrenginį." }, { status: 400 });
+    return NextResponse.json(
+      { error: "Pasirinkite įrenginį." },
+      { status: 400 }
+    );
   }
   if (problem.length < 10) {
     return NextResponse.json(
