@@ -132,7 +132,7 @@ export default function ShopCatalog({ products, categories, counts }) {
                   <div className={styles.media}>
                     <Image
                       src={product.image}
-                      alt=""
+                      alt={`${product.name} – iliustracija`}
                       width={160}
                       height={160}
                       unoptimized

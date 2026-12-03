@@ -17,6 +17,12 @@ export default async function sitemap() {
       changeFrequency: "daily",
       priority: 0.9,
     },
+    {
+      url: "https://virtucom.lt/privatumas",
+      lastModified,
+      changeFrequency: "yearly",
+      priority: 0.3,
+    },
     ...products.map((product) => ({
       url: `https://virtucom.lt/parduotuve/${product.slug}`,
       lastModified,

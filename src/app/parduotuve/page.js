@@ -6,6 +6,7 @@ import {
   getCategoryCounts,
   loadProducts,
 } from "@/lib/acme/catalog";
+import { EMAIL_MAILTO, PHONE_TEL } from "@/lib/phone";
 import styles from "./shop.module.css";
 
 export const metadata = {
@@ -39,10 +40,10 @@ export default async function ShopPage() {
               katalogas be mokėjimo – dėl užsakymo skambinkite arba rašykite.
             </p>
             <div className={styles.ctaRow}>
-              <a className={styles.ctaPrimary} href="tel:+37061271545">
+              <a className={styles.ctaPrimary} href={PHONE_TEL}>
                 Skambinti
               </a>
-              <a className={styles.ctaSecondary} href="mailto:uabgksvirtucom@gmail.com">
+              <a className={styles.ctaSecondary} href={EMAIL_MAILTO}>
                 Rašyti el. laišką
               </a>
             </div>

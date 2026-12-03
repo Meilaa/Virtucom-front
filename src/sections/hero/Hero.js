@@ -1,6 +1,7 @@
 "use client";
 import { useState, useEffect } from "react";
 import styles from "./Hero.module.css";
+import { PHONE_TEL } from "@/lib/phone";
 
 const backgrounds = [
   {
@@ -72,11 +73,11 @@ const PartsSection = () => {
         <p className={styles.slideTitle}>{title}</p>
         <p className={styles.subtext}>{subtitle}</p>
         <div className={styles.ctaRow}>
-          <a className={styles.ctaPrimary} href="tel:+37061271545">
+          <a className={styles.ctaPrimary} href={PHONE_TEL}>
             Skambinti
           </a>
-          <a className={styles.ctaSecondary} href="#services">
-            Paslaugos
+          <a className={styles.ctaSecondary} href="#uzklausa">
+            Palikti užklausą
           </a>
         </div>
       </div>

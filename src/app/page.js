@@ -5,9 +5,11 @@ import Footer from "../sections/footer/Footer";
 import About from "../sections/about/About";
 import OfficeLocation from "../sections/place/Place";
 import Hero from "../sections/hero/Hero";
-import Services from "../sections/services/Services";
+import Events from "../sections/events/Events";
 import Prices from "../sections/prices/Prices";
 import Programming from "../sections/programming/Programming";
+import Inquiry from "../sections/inquiry/Inquiry";
+import Testimonials from "../sections/testimonials/Testimonials";
 
 export const revalidate = 3600;
 
@@ -18,10 +20,12 @@ export default function Home() {
       <main id="main" className={styles.main}>
         <Hero />
         <About />
-        <Services />
         <List />
-        <Programming />
+        <Inquiry />
+        <Testimonials />
         <Prices />
+        <Events />
+        <Programming />
         <OfficeLocation />
       </main>
       <Footer />

@@ -1,0 +1,110 @@
+.section {
+  width: 100%;
+}
+
+.banner {
+  position: relative;
+  min-height: 22rem;
+  overflow: hidden;
+  background: var(--charcoal);
+  display: flex;
+  align-items: flex-end;
+}
+
+.bannerImage {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  opacity: 0.55;
+}
+
+.bannerVeil {
+  position: absolute;
+  inset: 0;
+  background:
+    linear-gradient(180deg, rgba(16, 21, 28, 0.2), rgba(16, 21, 28, 0.88)),
+    linear-gradient(90deg, rgba(2, 153, 220, 0.22), transparent 50%);
+}
+
+.bannerText {
+  position: relative;
+  z-index: 1;
+  width: min(100% - 2rem, var(--max));
+  margin: 0 auto 2.25rem;
+  color: #fff;
+}
+
+.eyebrow {
+  color: #7fd4f5;
+  font-weight: 700;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  font-size: 0.78rem;
+  margin-bottom: 0.65rem;
+}
+
+.bannerText h2 {
+  color: #fff;
+  font-size: clamp(1.7rem, 3.5vw, 2.5rem);
+  max-width: 16ch;
+  margin-bottom: 0.7rem;
+}
+
+.bannerText p {
+  max-width: 40ch;
+  color: rgba(255, 255, 255, 0.86);
+}
+
+.wrap {
+  width: min(100% - 2rem, var(--max));
+  margin: 0 auto;
+  padding: 1.75rem 0 3.25rem;
+}
+
+.grid {
+  list-style: none;
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 1rem;
+}
+
+.item {
+  padding: 1.2rem 1.15rem 1.3rem;
+  border-left: 3px solid var(--brand);
+  background: rgba(255, 255, 255, 0.72);
+  border-top: 1px solid var(--line);
+  border-right: 1px solid var(--line);
+  border-bottom: 1px solid var(--line);
+}
+
+.item h3 {
+  font-size: 1.15rem;
+  margin-bottom: 0.45rem;
+}
+
+.item p {
+  color: var(--ink-soft);
+  font-size: 0.98rem;
+}
+
+.cta {
+  margin-top: 1.35rem;
+  color: var(--ink-soft);
+}
+
+.cta a {
+  color: var(--brand-deep);
+  font-weight: 700;
+}
+
+@media (max-width: 47.9375rem) {
+  .banner {
+    min-height: 18rem;
+  }
+
+  .grid {
+    grid-template-columns: 1fr;
+  }
+}

@@ -9,6 +9,7 @@ import {
   getProductBySlug,
   loadProducts,
 } from "@/lib/acme/catalog";
+import { EMAIL, PHONE_TEL } from "@/lib/phone";
 import styles from "./product.module.css";
 
 export const revalidate = 3600;
@@ -57,7 +58,7 @@ export default async function ProductPage({ params }) {
             <div className={styles.media}>
               <Image
                 src={product.image}
-                alt=""
+                alt={`${product.name} – iliustracija`}
                 width={320}
                 height={320}
                 priority
@@ -83,12 +84,12 @@ export default async function ProductPage({ params }) {
               <p className={styles.description}>{product.description}</p>
 
               <div className={styles.actions}>
-                <a className={styles.ctaPrimary} href="tel:+37061271545">
+                <a className={styles.ctaPrimary} href={PHONE_TEL}>
                   Teirautis telefonu
                 </a>
                 <a
                   className={styles.ctaSecondary}
-                  href={`mailto:uabgksvirtucom@gmail.com?subject=${encodeURIComponent(
+                  href={`mailto:${EMAIL}?subject=${encodeURIComponent(
                     `Užklausa: ${product.name} (${product.supplierCode})`
                   )}`}
                 >
