@@ -1,4 +1,6 @@
 import { Syne, DM_Sans } from "next/font/google";
+import CookieNotice from "@/components/cookies/CookieNotice";
+import { EMAIL } from "@/lib/phone";
 import "./globals.css";
 
 const syne = Syne({
@@ -64,7 +66,7 @@ const localBusinessJsonLd = {
   name: "UAB GKSvirtucom",
   url: siteUrl,
   telephone: "+37061271545",
-  email: "uabgksvirtucom@gmail.com",
+  email: EMAIL,
   image: `${siteUrl}/hero2.webp`,
   description,
   address: {
@@ -101,6 +103,7 @@ export default function RootLayout({ children }) {
           }}
         />
         {children}
+        <CookieNotice />
       </body>
     </html>
   );

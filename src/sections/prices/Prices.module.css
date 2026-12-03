@@ -2,6 +2,30 @@
   padding: clamp(3.5rem, 8vw, 6rem) 0;
 }
 
+.pricesIntro {
+  width: min(100% - 2rem, var(--max));
+  margin: 0 auto 1.5rem;
+  max-width: 42rem;
+}
+
+.pricesIntro h2 {
+  font-size: clamp(1.8rem, 3.5vw, 2.5rem);
+  margin-bottom: 0.75rem;
+}
+
+.pricesIntro p {
+  color: var(--ink-soft);
+  margin-bottom: 0.65rem;
+}
+
+.warranty {
+  font-weight: 600;
+  color: var(--ink) !important;
+  padding: 0.75rem 0.9rem;
+  border-left: 3px solid var(--brand);
+  background: rgba(2, 153, 220, 0.08);
+}
+
 .pricesContainer {
   display: grid;
   grid-template-columns: 1fr 1fr;
@@ -25,8 +49,8 @@
   transform: translateY(-0.15rem);
 }
 
-.pricesLeft h2,
-.pricesRight h2 {
+.pricesLeft h3,
+.pricesRight h3 {
   font-size: clamp(1.4rem, 2.4vw, 1.9rem);
   line-height: 1.2;
   margin-bottom: 1.3rem;

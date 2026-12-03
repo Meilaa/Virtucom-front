@@ -45,46 +45,46 @@ const List = () => {
     <section className={styles.repair_list} id="repairs" aria-label="Remonto paslaugos">
       <RepairCard
         imageSrc="/computer.svg"
-        altText=""
+        altText="Kompiuterių remonto iliustracija"
         repairType="Kompiuterių"
         subtitle="Remontas"
         description="Visų tipų kompiuterių remontas, įskaitant stacionarius ir nešiojamus kompiuterius."
       />
       <RepairCard
         imageSrc="/tablet.svg"
-        altText=""
+        altText="Planšetinių kompiuterių remonto iliustracija"
         repairType="Planšetinių kompiuterių"
         subtitle="Remontas"
         description="Planšetinių kompiuterių remontas, apimantis įvairių gedimų diagnostiką ir jų šalinimą."
       />
       <RepairCard
         imageSrc="/phone.svg"
-        altText=""
+        altText="Telefonų remonto iliustracija"
         repairType="Telefonų"
         subtitle="Remontas"
         description="Išmaniųjų telefonų remontas, įskaitant ekrano keitimą ir baterijos problemas."
       />
       <RepairCard
         imageSrc="/printer.svg"
-        altText=""
+        altText="Spausdintuvų remonto iliustracija"
         repairType="Spausdintuvų"
         subtitle="Remontas"
         description="Spausdintuvų remontas, užtikrinantis jų efektyvų veikimą ir ilgaamžiškumą. Taip pat prekyba spausdintuvo kasetėmis."
       />
       <RepairCard
         imageSrc="/gps.svg"
-        altText=""
+        altText="GPS navigacijų žemėlapių atnaujinimo iliustracija"
         repairType="GPS navigacijų žemėlapių"
         subtitle="Naujinimas"
         description="GPS navigacijų žemėlapių atnaujinimas, užtikrinantis naujausią informaciją Jūsų prietaisuose."
       />
-    <RepairCard
-      imageSrc="/shop.svg"
-      altText=""
-      repairType="Prekyba"
-      description="Kompiuteriai, TV, telefonai ir IT prekės – atidaryti katalogą."
-      href="/parduotuve"
-    />
+      <RepairCard
+        imageSrc="/shop.svg"
+        altText="IT prekių katalogo iliustracija"
+        repairType="Prekyba"
+        description="Kompiuteriai, TV, telefonai ir IT prekės – atidaryti katalogą."
+        href="/parduotuve"
+      />
     </section>
   );
 };

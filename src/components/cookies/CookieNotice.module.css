@@ -1,0 +1,66 @@
+.banner {
+  position: fixed;
+  z-index: 80;
+  left: 1rem;
+  right: 1rem;
+  bottom: 1rem;
+  max-width: 36rem;
+  margin: 0 auto;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.85rem 1rem;
+  padding: 1rem 1.1rem;
+  background: rgba(16, 21, 28, 0.96);
+  color: #f4f7fa;
+  border: 1px solid rgba(255, 255, 255, 0.12);
+  box-shadow: 0 12px 40px rgba(0, 0, 0, 0.28);
+}
+
+.banner p {
+  flex: 1 1 14rem;
+  margin: 0;
+  font-size: 0.92rem;
+  line-height: 1.5;
+  color: rgba(244, 247, 250, 0.9);
+}
+
+.banner a {
+  color: #7fd4f5;
+  text-decoration: underline;
+  text-underline-offset: 2px;
+}
+
+.button {
+  flex: 0 0 auto;
+  min-height: 2.6rem;
+  padding: 0.55rem 1.1rem;
+  border: 0;
+  background: var(--brand, #0299dc);
+  color: #fff;
+  font-family: var(--font-display);
+  font-weight: 700;
+  font-size: 0.92rem;
+  cursor: pointer;
+}
+
+.button:hover {
+  background: #0177ad;
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .banner {
+    animation: rise 0.35s ease;
+  }
+}
+
+@keyframes rise {
+  from {
+    opacity: 0;
+    transform: translateY(0.6rem);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}

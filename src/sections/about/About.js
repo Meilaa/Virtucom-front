@@ -9,13 +9,11 @@ function About() {
             Apie <span className={styles.highlight}>Mus</span>
           </h2>
           <p>
-            UAB „GKSvirtucom“ įsteigėme jau 1995 metais, todėl siūlome
-            aukščiausios kokybės klientų aptarnavimą ir profesionalias remonto
-            paslaugas visai Jūsų technologinei ir muzikos įrangai. Nesvarbu, ar
-            tai kompiuteris, išmanusis įrenginys, muzikos instrumentas – mes
-            pasirūpinsime greitu ir patikimu remontu, kad Jūsų įranga vėl veiktų
-            nepriekaištingai. Teikiame paslaugas tiek namų vartotojams, tiek
-            verslui, todėl esame patikimas partneris bet kokio tipo technikai.
+            Nuo 1995 m. Vilkaviškyje dirbame kaip vietinis technikos servisas.
+            UAB „GKSvirtucom“ siūlo profesionalų kompiuterių, telefonų, spausdintuvų
+            ir kitos technikos remontą, taip pat muzikos instrumentų bei garso ir
+            šviesos įrangos paslaugas. Aptarnaujame ir namų vartotojus, ir verslą —
+            greitai, aiškiai ir su garantija.
           </p>
         </div>
         <div>
