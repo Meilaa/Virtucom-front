@@ -21,8 +21,8 @@ export default function Home() {
         <Hero />
         <About />
         <List />
-        <Inquiry />
         <Prices />
+        <Inquiry />
         <Events />
         <Programming />
         <OfficeLocation />
