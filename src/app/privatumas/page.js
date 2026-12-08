@@ -20,7 +20,7 @@ export default function PrivacyPage() {
         <article className={styles.article}>
           <p className={styles.eyebrow}>Teisinė informacija</p>
           <h1>Privatumo politika</h1>
-          <p className={styles.updated}>Atnaujinta: 2026-12-03</p>
+          <p className={styles.updated}>Atnaujinta: 2026-12-08</p>
 
           <section>
             <h2>1. Duomenų valdytojas</h2>
@@ -36,12 +36,8 @@ export default function PrivacyPage() {
             <h2>2. Kokius duomenis renkame</h2>
             <ul>
               <li>
-                Užklausos formoje: vardas (jei nurodytas), telefonas, įrenginys,
-                gedimo aprašymas, pasirinktinai nuotrauka.
-              </li>
-              <li>
-                Susisiekimo metu: el. paštas ar telefono numeris, kurį mums
-                pateikiate.
+                Susisiekimo metu (telefonu ar el. paštu): kontaktai ir
+                informacija, kurią mums pateikiate dėl remonto ar konsultacijos.
               </li>
               <li>
                 Techniniai duomenys: IP adresas, naršyklės tipas — tiek, kiek
