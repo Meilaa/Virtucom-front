@@ -7,7 +7,7 @@ function Programming() {
       <div className={styles.programmingContainer}>
         <Image
           src="/programming.jpg"
-          alt="Internetinių svetainių kūrimas"
+          alt="Internetinių svetainių kūrimas – GKSvirtucom programavimo paslaugos"
           width={550}
           height={400}
         />

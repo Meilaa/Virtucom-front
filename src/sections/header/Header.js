@@ -4,6 +4,7 @@ import styles from "./Header.module.css";
 import Image from "next/image";
 import Link from "next/link";
 import { usePathname } from "next/navigation";
+import { EMAIL, EMAIL_MAILTO, PHONE_DISPLAY, PHONE_TEL } from "@/lib/phone";
 
 function Header() {
   const pathname = usePathname();
@@ -81,7 +82,7 @@ function Header() {
             <span>I–V 9–18, VI 9–13</span>
           </div>
           <div className={styles.topHeaderLast}>
-            <a href="tel:+37061271545">
+            <a href={PHONE_TEL}>
               <svg
                 viewBox="0 -5 25 25"
                 fill="#0299DC"
@@ -100,11 +101,9 @@ function Header() {
                   strokeLinejoin="round"
                 />
               </svg>
-              +370 612 71545
+              {PHONE_DISPLAY}
             </a>
-            <a href="mailto:uabgksvirtucom@gmail.com">
-              uabgksvirtucom@gmail.com
-            </a>
+            <a href={EMAIL_MAILTO}>{EMAIL}</a>
           </div>
         </div>
         <nav className={styles.headerBottom} aria-label="Pagrindinė navigacija">
@@ -112,24 +111,21 @@ function Header() {
             Apie
           </Link>
           <Link
-            href="/#services"
+            href="/#uzklausa"
             className={styles.link}
             onClick={handleSmoothScroll}
           >
-            Paslaugos
+            Užklausa
           </Link>
           <Link href="/#price" className={styles.link} onClick={handleSmoothScroll}>
             Kainos
           </Link>
           <Link
-            href="/parduotuve"
-            className={
-              pathname?.startsWith("/parduotuve")
-                ? `${styles.link} ${styles.linkActive}`
-                : styles.link
-            }
+            href="/#renginiai"
+            className={styles.link}
+            onClick={handleSmoothScroll}
           >
-            Parduotuvė
+            Garsas
           </Link>
           <Link
             href="/#footer"
