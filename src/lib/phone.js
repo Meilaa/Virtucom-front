@@ -5,4 +5,4 @@ export const EMAIL = "uabgksvirtucom@gmail.com";
 export const EMAIL_MAILTO = `mailto:${EMAIL}`;
 
 /** Where repair inquiry form submissions are delivered */
-export const INQUIRY_EMAIL = "meila.andriuskeviciute@gmail.com";
+export const INQUIRY_EMAIL = "uabgksvirtucom@gmail.com";
