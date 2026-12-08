@@ -2,13 +2,7 @@
 
 import { useState } from "react";
 import styles from "./Inquiry.module.css";
-import {
-  EMAIL,
-  EMAIL_MAILTO,
-  INQUIRY_EMAIL,
-  PHONE_DISPLAY,
-  PHONE_TEL,
-} from "@/lib/phone";
+import { EMAIL, EMAIL_MAILTO, PHONE_DISPLAY, PHONE_TEL } from "@/lib/phone";
 
 const DEVICES = [
   "Kompiuteris",
@@ -20,11 +14,6 @@ const DEVICES = [
   "Robotas siurblys",
   "Kita",
 ];
-
-function isValidPhone(value) {
-  const digits = String(value || "").replace(/\D/g, "");
-  return digits.length >= 8 && digits.length <= 15;
-}
 
 export default function Inquiry() {
   const [device, setDevice] = useState("");
@@ -59,54 +48,24 @@ export default function Inquiry() {
   const onSubmit = async (event) => {
     event.preventDefault();
     setError("");
-
-    if (!isValidPhone(phone)) {
-      setError("Įveskite teisingą telefono numerį.");
-      return;
-    }
-    if (!device) {
-      setError("Pasirinkite įrenginį.");
-      return;
-    }
-    if (problem.trim().length < 10) {
-      setError("Aprašykite gedimą bent keliu sakiniais.");
-      return;
-    }
-
     setStatus("loading");
 
     try {
       const body = new FormData();
-      body.append("_subject", `Virtucom remonto užklausa: ${device}`);
-      body.append("_template", "table");
-      body.append("_captcha", "false");
-      body.append("_honey", "");
-      body.append("Vardas", name.trim() || "—");
-      body.append("Telefonas", phone.trim());
-      body.append("Įrenginys", device);
-      body.append("Gedimas", problem.trim());
-      body.append("Šaltinis", "https://virtucom.lt/#uzklausa");
-      if (photo) {
-        body.append("Nuotrauka", photo, photo.name || "nuotrauka.jpg");
-      }
+      body.append("name", name.trim());
+      body.append("phone", phone.trim());
+      body.append("device", device);
+      body.append("problem", problem.trim());
+      if (photo) body.append("photo", photo);
 
-      const res = await fetch(
-        `https://formsubmit.co/ajax/${encodeURIComponent(INQUIRY_EMAIL)}`,
-        {
-          method: "POST",
-          body,
-          headers: { Accept: "application/json" },
-        }
-      );
-
+      const res = await fetch("/api/inquiry", {
+        method: "POST",
+        body,
+      });
       const data = await res.json().catch(() => ({}));
       if (!res.ok) {
-        throw new Error(
-          data?.message ||
-            "Nepavyko išsiųsti. Paskambinkite arba parašykite el. paštu."
-        );
+        throw new Error(data?.error || "Nepavyko išsiųsti.");
       }
-
       setStatus("success");
       setProblem("");
       setPhone("");
@@ -116,10 +75,7 @@ export default function Inquiry() {
       setPhotoName("");
     } catch (err) {
       setStatus("idle");
-      setError(
-        err.message ||
-          "Nepavyko išsiųsti. Paskambinkite arba parašykite el. paštu."
-      );
+      setError(err.message || "Nepavyko išsiųsti. Paskambinkite mums.");
     }
   };
 
@@ -129,7 +85,7 @@ export default function Inquiry() {
         <header className={styles.head}>
           <h2 id="inquiry-heading">Remonto užklausa</h2>
           <p>
-            Užpildykite formą — laiškas ateis mums el. paštu. Skubiais atvejais
+            Užpildykite formą — atsakysime darbo valandomis. Skubiais atvejais
             skambinkite <a href={PHONE_TEL}>{PHONE_DISPLAY}</a>.
           </p>
         </header>
@@ -169,7 +125,7 @@ export default function Inquiry() {
 
           {status === "success" ? (
             <div className={styles.success} role="status">
-              <h3>Ačiū — užklausą išsiuntėme</h3>
+              <h3>Ačiū — užklausą gavome</h3>
               <p>
                 Susisieksime nurodytu telefonu darbo valandomis. Jei skubu —
                 skambinkite <a href={PHONE_TEL}>{PHONE_DISPLAY}</a>.
