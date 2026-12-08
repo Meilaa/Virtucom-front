@@ -128,16 +128,6 @@ function Header() {
             Garsas
           </Link>
           <Link
-            href="/parduotuve"
-            className={
-              pathname?.startsWith("/parduotuve")
-                ? `${styles.link} ${styles.linkActive}`
-                : styles.link
-            }
-          >
-            Parduotuvė
-          </Link>
-          <Link
             href="/#footer"
             className={styles.link}
             onClick={handleSmoothScroll}

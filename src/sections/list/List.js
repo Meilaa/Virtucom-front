@@ -1,17 +1,9 @@
 import Image from "next/image";
-import Link from "next/link";
 import styles from "./List.module.css";
 
-const RepairCard = ({
-  imageSrc,
-  altText,
-  repairType,
-  subtitle,
-  description,
-  href,
-}) => {
-  const inner = (
-    <>
+const RepairCard = ({ imageSrc, altText, repairType, subtitle, description }) => {
+  return (
+    <article className={styles.card} tabIndex={0}>
       <Image src={imageSrc} alt={altText} width={200} height={200} />
       <div className={styles.cardBody}>
         <div className={styles.text}>
@@ -22,20 +14,6 @@ const RepairCard = ({
           <p>{description}</p>
         </div>
       </div>
-    </>
-  );
-
-  if (href) {
-    return (
-      <Link href={href} className={styles.card}>
-        {inner}
-      </Link>
-    );
-  }
-
-  return (
-    <article className={styles.card} tabIndex={0}>
-      {inner}
     </article>
   );
 };
@@ -77,13 +55,6 @@ const List = () => {
         repairType="GPS navigacijų žemėlapių"
         subtitle="Naujinimas"
         description="GPS navigacijų žemėlapių atnaujinimas, užtikrinantis naujausią informaciją Jūsų prietaisuose."
-      />
-      <RepairCard
-        imageSrc="/shop.svg"
-        altText="IT prekių katalogo iliustracija"
-        repairType="Prekyba"
-        description="Kompiuteriai, TV, telefonai ir IT prekės – atidaryti katalogą."
-        href="/parduotuve"
       />
     </section>
   );

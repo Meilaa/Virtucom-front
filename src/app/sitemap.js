@@ -1,7 +1,4 @@
-import { loadProducts } from "@/lib/acme/catalog";
-
-export default async function sitemap() {
-  const products = await loadProducts();
+export default function sitemap() {
   const lastModified = new Date();
 
   return [
@@ -12,22 +9,10 @@ export default async function sitemap() {
       priority: 1,
     },
     {
-      url: "https://virtucom.lt/parduotuve",
-      lastModified,
-      changeFrequency: "daily",
-      priority: 0.9,
-    },
-    {
       url: "https://virtucom.lt/privatumas",
       lastModified,
       changeFrequency: "yearly",
       priority: 0.3,
     },
-    ...products.map((product) => ({
-      url: `https://virtucom.lt/parduotuve/${product.slug}`,
-      lastModified,
-      changeFrequency: "weekly",
-      priority: 0.7,
-    })),
   ];
 }
