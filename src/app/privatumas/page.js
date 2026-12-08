@@ -36,8 +36,13 @@ export default function PrivacyPage() {
             <h2>2. Kokius duomenis renkame</h2>
             <ul>
               <li>
-                Susisiekimo metu (telefonu ar el. paštu): kontaktai ir
-                informacija, kurią mums pateikiate dėl remonto ar konsultacijos.
+                Užklausos formoje: vardas (jei nurodytas), telefonas, įrenginys,
+                gedimo aprašymas, pasirinktinai nuotrauka. Šie duomenys
+                siunčiami el. paštu remonto užklausai apdoroti.
+              </li>
+              <li>
+                Susisiekimo metu: el. paštas ar telefono numeris, kurį mums
+                pateikiate.
               </li>
               <li>
                 Techniniai duomenys: IP adresas, naršyklės tipas — tiek, kiek
